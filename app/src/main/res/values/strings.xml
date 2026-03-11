@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CertificadosUCC</string>
+    <string-array name="programas">
+        <item>Ingeniería de Sistemas</item>
+        <item>Ingeniería Industrial</item>
+        <item>Administración de Empresas</item>
+        <item>Contaduría Pública</item>
+    </string-array>
+</resources>
